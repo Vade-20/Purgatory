@@ -1,0 +1,31 @@
+# Unreal-generated folders: rebuilt automatically when the project opens or builds.
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Compiled game module: keep the DLL so the project opens without Visual Studio,
+# but not the debug symbols (60 MB) or other build leftovers.
+Binaries/*
+!Binaries/Win64/
+Binaries/Win64/*
+!Binaries/Win64/UnrealEditor-Purgatory.dll
+!Binaries/Win64/UnrealEditor.modules
+!Binaries/Win64/PurgatoryEditor.target
+
+# Visual Studio and Rider: regenerate with "Generate Visual Studio project files".
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.opensdf
+*.sdf
+
+# The gameplay video is over GitHub's 100 MB file limit: share it via YouTube/Vimeo instead.
+# The screenshots in Portfolio/Screenshots are included.
+Portfolio/*.mp4
+
+# Python caches from the asset scripts.
+__pycache__/
+*.pyc
